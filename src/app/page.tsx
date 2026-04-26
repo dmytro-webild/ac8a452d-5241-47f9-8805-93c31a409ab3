@@ -37,6 +37,7 @@ export default function LandingPage() {
         { name: "Contact", id: "contact" },
       ]}
       brandName="SRI JANA PRIYA CLOTH SALES"
+      button={{ text: "Enquire Now" }}
     />
   </div>
 
@@ -91,6 +92,8 @@ export default function LandingPage() {
         { id: "2", icon: Heart, title: "Happy Customers", value: "5000+" },
         { id: "3", icon: Sparkles, title: "Designs", value: "500+" }
       ]}
+      textboxLayout="default"
+      useInvertedBackground={false}
     />
   </div>
 
@@ -115,6 +118,7 @@ export default function LandingPage() {
         { id: "2", title: "Location", content: "Market Center, Srirampuram, Gudivada." }
       ]}
       faqsAnimation="slide-up"
+      textboxLayout="default"
       useInvertedBackground={false}
     />
   </div>
@@ -126,6 +130,7 @@ export default function LandingPage() {
       description="We look forward to seeing you at our store. Follow our latest updates for new stock alerts."
       onSubmit={(email) => console.log(email)}
       useInvertedBackground={true}
+      background={{ variant: "plain" }}
       imageSrc="http://img.b2bpic.net/free-photo/city-background-panoramic-view_23-2148892904.jpg"
     />
   </div>
